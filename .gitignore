@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.dart_tool/
+build/
+*.iml
+.idea/
+.DS_Store
+.superpowers/
+.claude/
+
+# Flutter client
+app/build/
+app/.dart_tool/
+app/ios/Pods/
+app/**/*.g.dart
